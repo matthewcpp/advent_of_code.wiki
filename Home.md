@@ -7,3 +7,5 @@
 - Day 14
   - investigate moving from 2d grid -> unordered_map
   - speedup by using sand path to shortcut simulation steps..sand follows mostly same path as the previous unit
+- Day 16
+  - Look at removing 2 graph members on tunnels class
